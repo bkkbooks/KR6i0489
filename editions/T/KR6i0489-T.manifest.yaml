@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6i0489/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0489/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 得道梯橙錫杖經
+  identifiers:
+    krp: KR6i0489
+    cbeta: T17n0785
+    cbeta_old_id: T17n0785
+    authorityid: CA0000745
+    json_key: T0785
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0785.xml
+    old_id: T17n0785
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0489_000-T.yaml, hash: 'sha256:500912a88c1b1d4af38317d667cc6b101ab1a90db0befa7077b368b56df5bf9e'}
+  - {seq: 1, filename: KR6i0489_001-T.yaml, hash: 'sha256:73855194c5f04f979fa6287d1cd567c940aafbd890c4af6992035946a6c5ae58'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0489_000-T.markers.yaml, hash: 'sha256:3d5d6a41ccaa7167538ba6861d906e571c906e59ca3ca654c6648c8786b69d29'}
+  - {seq: 1, role: markers, filename: assets/KR6i0489_001-T.markers.yaml, hash: 'sha256:fd98a05fb39f5ecbcf8c88b4685c93656e32975eef59de378a89f16bf24fa6ee'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0489_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2197
+  label: 得道梯橙錫杖經
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0489_T_001-mulu-1
+    span:
+    - body
+    - 1860
+    - 1860
+  label: 又持錫杖法
+  type: mulu
+  level: 1
+hash: sha256:3850bdb63c2648d23d16c4b5173cd1b6c828a4e01eda8af3c6cf38b844167925

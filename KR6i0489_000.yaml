@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0489/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 得道梯橙錫杖經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T17/T17n0785.xml
+    old_id: T17n0785
+hash: sha256:500912a88c1b1d4af38317d667cc6b101ab1a90db0befa7077b368b56df5bf9e
