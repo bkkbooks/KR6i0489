@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0489_000.yaml, hash: 'sha256:500912a88c1b1d4af38317d667cc6b101ab1a90db0befa7077b368b56df5bf9e'}
-  - {seq: 1, filename: KR6i0489_001.yaml, hash: 'sha256:b637feb537c156d1e2d2f883150522a086798f7c5d763e9246774a2e0b0acbe1'}
+  - {seq: 1, filename: KR6i0489_001.yaml, hash: 'sha256:73855194c5f04f979fa6287d1cd567c940aafbd890c4af6992035946a6c5ae58'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0489_001.markers.yaml, hash: 'sha256:0eb30f0a198c664e2de9ab13123009cf455fbfaeed9adb7c1ab570c585f60b56'}
+  - {seq: 0, role: markers, filename: assets/KR6i0489_000.markers.yaml, hash: 'sha256:3614e84996c4a603de628bebdba4af1de0651230421535449a817f3a25043499'}
+  - {seq: 1, role: markers, filename: assets/KR6i0489_001.markers.yaml, hash: 'sha256:10408a007ecdd814de36479998cc0f4044064c463740c55e3a17ad4f09252d51'}
 table_of_contents:
 - ref:
     seq: 1
@@ -58,7 +59,4 @@ table_of_contents:
   label: 又持錫杖法
   type: mulu
   level: 1
-hash: sha256:fe20890cb62e3946da58b60500d1a9e9d6b732294e77266b00a1e2326ca85a4e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:aa9cd0a3ccacd751f9f6b567df5cfa29101d40c286e8d39815ce22b68918b096
