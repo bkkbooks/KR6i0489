@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0489/v1
 canonical_location: https://kanripo.org/bkk/KR6i0489/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 得道梯橙錫杖經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0489_000.yaml, hash: 'sha256:500912a88c1b1d4af38317d667cc6b101ab1a90db0befa7077b368b56df5bf9e'}
-  - {seq: 1, filename: KR6i0489_001.yaml, hash: 'sha256:73855194c5f04f979fa6287d1cd567c940aafbd890c4af6992035946a6c5ae58'}
+  - {seq: 1, filename: KR6i0489_001.yaml, hash: 'sha256:01f45c673dc6c1b5c94ba1cbd99006926e7656fc4a65ab5a6e067fe03e1c2293'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0489_000.markers.yaml, hash: 'sha256:3614e84996c4a603de628bebdba4af1de0651230421535449a817f3a25043499'}
-  - {seq: 1, role: markers, filename: assets/KR6i0489_001.markers.yaml, hash: 'sha256:10408a007ecdd814de36479998cc0f4044064c463740c55e3a17ad4f09252d51'}
+  - {seq: 1, role: markers, filename: assets/KR6i0489_001.markers.yaml, hash: 'sha256:3c4da2ae96695dba7e64fb393f04d9004c6e7d83029e067a9337cea13bd73c30'}
 table_of_contents:
 - ref:
     seq: 1
@@ -59,4 +59,7 @@ table_of_contents:
   label: 又持錫杖法
   type: mulu
   level: 1
-hash: sha256:aa9cd0a3ccacd751f9f6b567df5cfa29101d40c286e8d39815ce22b68918b096
+hash: sha256:c3e4267b21b55030af46f83d1b3e62c9ff1e12f84f02f33e4473cfe88c80721b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
